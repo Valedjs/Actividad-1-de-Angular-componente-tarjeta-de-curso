@@ -1,0 +1,16 @@
+<div class="tarjeta">
+  <div class="icono">{{ curso.icono }}</div>
+  <h2>{{ curso.nombre }}</h2>
+  <p>Código: {{ curso.id }}</p>
+  <p>Docente: {{ curso.docente }}</p>
+
+  @if (curso.cupos === 0) {
+    <p class="sin-cupos">Sin cupos</p>
+  } @else {
+    <p>Cupos: {{ curso.cupos }}</p>
+  }
+
+  <button (click)="inscribirse()" [disabled]="curso.cupos === 0">
+    Inscribirse
+  </button>
+</div>

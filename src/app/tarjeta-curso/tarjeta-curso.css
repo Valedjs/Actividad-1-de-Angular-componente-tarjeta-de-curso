@@ -1,0 +1,72 @@
+.tarjeta {
+  background: white;
+  border: 1px solid #d9dee7;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+.icono {
+  font-size: 48px;
+}
+
+h2 {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+p {
+  margin: 6px 0;
+  color: #444;
+}
+
+.sin-cupos {
+  color: #c62828;
+  font-weight: bold;
+}
+
+button {
+  margin-top: 12px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #1565c0;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #d5d5d5;
+  color: #555;
+  cursor: not-allowed;
+}
+
+:host:nth-child(1) .tarjeta {
+  background: #ffe3df;
+  border-color: #ed6a5a;
+}
+
+:host:nth-child(2) .tarjeta {
+  background: #eeeaff;
+  border-color: #7668e8;
+}
+
+:host:nth-child(3) .tarjeta {
+  background: #fff0cf;
+  border-color: #ef9b32;
+}
+
+:host:nth-child(4) .tarjeta {
+  background: #dff6f1;
+  border-color: #32a89b;
+}
+
+:host:nth-child(5) .tarjeta {
+  background: #e3efff;
+  border-color: #367ed7;
+}
+
+:host:nth-child(6) .tarjeta {
+  background: #ffe3f1;
+  border-color: #d75c96;
+}

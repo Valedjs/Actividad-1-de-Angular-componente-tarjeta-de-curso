@@ -1,0 +1,7 @@
+<h1>Cursos disponibles</h1>
+
+<div class="lista">
+  @for (curso of cursos; track curso.id) {
+      <app-tarjeta-curso [curso]="curso" />
+  }
+</div>
