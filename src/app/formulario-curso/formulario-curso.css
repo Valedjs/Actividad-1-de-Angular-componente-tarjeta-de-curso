@@ -1,0 +1,76 @@
+.formulario {
+  margin-bottom: 24px;
+  padding: 24px;
+  background: #f6f4ff;
+  border: 1px solid #7668e8;
+  border-radius: 12px;
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: 20px;
+}
+
+.campos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.campo {
+  display: flex;
+  flex: 1 1 200px;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cupos {
+  flex: 0 1 100px;
+}
+
+label {
+  color: #444;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  background: white;
+  border: 1px solid #8a84b8;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+input:focus {
+  border-color: #5a4bd1;
+  outline: 2px solid #c9c2fa;
+}
+
+button {
+  height: 42px;
+  padding: 0 28px;
+  background: #5a4bd1;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #d5d5d5;
+  color: #555;
+  cursor: not-allowed;
+}
+
+.aviso {
+  margin: 14px 0 0;
+  color: #555;
+  font-size: 14px;
+}

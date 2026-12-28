@@ -1,7 +1,13 @@
 <h1>Cursos disponibles</h1>
 
+<app-formulario-curso (guardar)="agregarCurso($event)" />
+
+<p>Total de cursos: {{ cursos.length }}</p>
+
 <div class="lista">
   @for (curso of cursos; track curso.id) {
-      <app-tarjeta-curso [curso]="curso" />
+    <app-tarjeta-curso [curso]="curso" (eliminar)="eliminarCurso($event)" />
+  } @empty {
+    <p>No hay cursos registrados.</p>
   }
 </div>

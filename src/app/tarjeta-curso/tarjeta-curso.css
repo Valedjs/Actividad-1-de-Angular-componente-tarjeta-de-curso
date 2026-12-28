@@ -70,3 +70,8 @@ button:disabled {
   background: #ffe3f1;
   border-color: #d75c96;
 }
+
+.eliminar {
+  margin-left: 8px;
+  background: #c62828;
+}

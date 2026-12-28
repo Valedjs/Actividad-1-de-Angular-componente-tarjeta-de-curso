@@ -1,0 +1,26 @@
+<div class="formulario">
+  <h2>🎼 Agregar curso</h2>
+
+  <div class="campos">
+    <div class="campo">
+      <label for="nombre">Nombre</label>
+      <input id="nombre" type="text" placeholder="Ej: Ukelele" [(ngModel)]="nombre" />
+    </div>
+
+    <div class="campo">
+      <label for="docente">Docente</label>
+      <input id="docente" type="text" placeholder="Ej: Ana Vera" [(ngModel)]="docente" />
+    </div>
+
+    <div class="campo cupos">
+      <label for="cupos">Cupos</label>
+      <input id="cupos" type="number" min="1" [(ngModel)]="cupos" />
+    </div>
+
+    <button (click)="enviar()" [disabled]="!datosValidos()">Guardar</button>
+  </div>
+
+  @if (!datosValidos()) {
+    <p class="aviso">Complete todos los datos. Los cupos deben ser 1 o más.</p>
+  }
+</div>
